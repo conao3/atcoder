@@ -1,4 +1,12 @@
-# AtCoder Solutions
+<p align="center"><img src="docs/assets/banner.png" alt="AtCoder Solutions: My C++ and Python solutions to AtCoder contest problems, with sample tests" width="880"></p>
+
+<p align="center"><strong>My C++ and Python solutions to AtCoder contest problems, with sample tests</strong></p>
+
+<p align="center"><a href="https://github.com/conao3/atcoder/stargazers"><img src="https://img.shields.io/github/stars/conao3/atcoder?style=flat" alt="GitHub stars"></a></p>
+
+<p align="center"><a href="#contests">Contests</a> | <a href="#usage">Usage</a> | <a href="#complexity">Complexity</a> | <a href="#license">License</a></p>
+
+<h1>AtCoder Solutions</h1>
 
 My solutions for AtCoder competitive programming problems, written in C++ and Python.
 
