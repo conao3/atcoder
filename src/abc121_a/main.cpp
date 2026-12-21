@@ -18,7 +18,7 @@ typedef long double ld;
 ll gcd(ll a, ll b) { return b ? gcd(b, a % b) : a; }
 
 ll solve(ll H, ll W, ll h, ll w) {
-  // TODO: edit here
+  return (H - h) * (W - w);
 }
 
 int main() {

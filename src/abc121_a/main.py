@@ -1,11 +1,8 @@
 #!/usr/bin/env python3
 
-from typing import *
 
-
-# def solve(H: int, W: int, h: int, w: int) -> int:
-def solve(H, W, h, w):
-    pass
+def solve(H: int, W: int, h: int, w: int) -> int:
+    return (H - h) * (W - w)
 
 
 def main():
